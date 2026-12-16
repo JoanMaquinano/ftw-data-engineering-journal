@@ -61,12 +61,12 @@
 - How much technical detail belongs in the capstone presentation versus the engineering appendix.
 
 ## One small next step
-- [ ] Define the capstone problem, audience, data sources, Gold marts, dashboard questions, and presentation story.
+- [x] Define the capstone problem, audience, data sources, Gold marts, dashboard questions, and presentation story.
 
 ## Git checkpoint
-- [ ] I created or updated a file
-- [ ] I wrote a commit
-- [ ] I pushed my changes
+- [x] I created or updated a file
+- [x] I wrote a commit
+- [x] I pushed my changes
 
 ## Decisions or assumptions (optional)
 - Start locally, then implement and validate the production pattern in Databricks.

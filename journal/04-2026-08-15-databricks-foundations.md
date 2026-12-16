@@ -29,9 +29,9 @@
 - [x] Practice identifying different data types and file formats from real datasets.
 
 ## Git checkpoint
-- [ ] I created or updated a file
-- [ ] I wrote a commit
-- [ ] I pushed my changes
+- [x] I created or updated a file
+- [x] I wrote a commit
+- [x] I pushed my changes
 
 ## Decisions or assumptions 
 - I assumed that understanding data fundamentals first is more important than memorizing Databricks features.

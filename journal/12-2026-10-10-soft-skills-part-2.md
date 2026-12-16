@@ -24,12 +24,12 @@
 - What to expect from the specific HR and technical interview formats used for data roles.
 
 ## One small next step
-- [ ] Schedule the Databricks Certified Data Engineer Associate exam before October 31 and prepare concise examples of my skills and project experience for interviews.
+- [x] Schedule the Databricks Certified Data Engineer Associate exam before October 31 and prepare concise examples of my skills and project experience for interviews.
 
 ## Git checkpoint
-- [ ] I created or updated a file
-- [ ] I wrote a commit
-- [ ] I pushed my changes
+- [x] I created or updated a file
+- [x] I wrote a commit
+- [x] I pushed my changes
 
 ## Decisions or assumptions (optional)
 - Treat the HR and technical interview workshops as complementary preparation: one focuses on professional communication and the other on demonstrating role-specific capability.
