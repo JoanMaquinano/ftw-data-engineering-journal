@@ -41,6 +41,7 @@ The goal of this repository is not to create perfect notes, but to build a consi
 | 13 | 2026-10-17 | Critical Thinking & Capstone Presentations |
 | 14 | 2026-10-24 | Capstone Presentation & Celebration |
 | 15 | After FTW | Career Seminar, Friendship & Sisterhood |
+| 16 | After FTW | Projects and Portfolio |
 
 ---
 

@@ -49,4 +49,4 @@
 - Next: Designing a small end-to-end data product that uses governed data to deliver a useful analytics or AI experience.
 
 ## Mood or meme
-- Learn, build, share, accelerate—and enjoy the moment along the way.
+- Learn, build, share, accelerate, and enjoy the moment along the way.

@@ -7,7 +7,7 @@
 - **Building Trustable Pipelines:** Failure is inevitable (missing files, network errors, late records, schema changes). A trustable pipeline designs for failure and ensures idempotency so rerunning it safely yields the exact same state without producing duplicate data.
 - **Ingestion Patterns & Strategies:**
   - *Files:* Ingest into the Bronze layer without altering raw structure. Prefer downloads over scraping.
-  - *Databases:* Perform incremental loads via timestamps (`WHERE updated_at > last_processed`) or sequential IDs—never query the entire database with `SELECT *`.
+  - *Databases:* Perform incremental loads via timestamps (`WHERE updated_at > last_processed`) or sequential IDs; never query the entire database with `SELECT *`.
   - *APIs:* Require handling pagination, rate limits, authentication, timeouts, and network failure.
   - *Web Scraping:* Extremely fragile due to UI changes; requires metadata capture for governance and provenance.
 - **Data Mutation & History:** 

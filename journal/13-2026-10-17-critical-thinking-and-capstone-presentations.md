@@ -47,4 +47,4 @@
 - Next: Evaluating assumptions systematically and making the capstone presentation both concise and convincing.
 
 ## Mood or meme
-- Ask what, then why, then how—and keep asking until the answer is something you can explain.
+- Ask what, then why, then how, and keep asking until the answer is something you can explain.
