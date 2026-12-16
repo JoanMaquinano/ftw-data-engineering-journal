@@ -1,4 +1,4 @@
-# Journal - 2026-10-10 - Soft Skills Part 2
+# Journal - 2026-10-10 - Career Readiness & Interview Preparation
 
 ## Today in one sentence
 - Today focused on career readiness through learning about AI and data roles, navigating a career path, financial literacy, and practicing for HR and technical interviews.

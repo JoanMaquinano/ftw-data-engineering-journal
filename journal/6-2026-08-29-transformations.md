@@ -1,4 +1,4 @@
-# Journal - 2026-08-29 - Session 6: Spark & Transformations
+# Journal - 2026-08-29 - Session 6: Dimensional Modeling & Engineering Practices
 
 ## Today in one sentence
 - I learned that a good data engineering project is not just about producing the right answer, but building a system that others can understand, validate, maintain, and reuse.

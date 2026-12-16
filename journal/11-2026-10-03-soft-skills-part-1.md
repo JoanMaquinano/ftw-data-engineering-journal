@@ -1,4 +1,4 @@
-# Journal - 2026-10-03 - Soft Skills Part 1
+# Journal - 2026-10-03 - Capstone Assessment & Presentation
 
 ## Today in one sentence
 - Today introduced the schedule and assessment context for the final stage of the program, including certification preparation, resume support, work-life balance, public presentation, and the capstone rubric.
