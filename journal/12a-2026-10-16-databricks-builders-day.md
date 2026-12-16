@@ -44,12 +44,9 @@
 - ![Celebrating Databricks Builders Day](../assets/databricks-builders-day-2026.png)
 
 ## Reflection (optional)
-- What felt easy today?
-- Recognizing familiar ideas such as data pipelines, governance, analytics, and AI/BI in the wider platform.
-- What felt difficult today?
-- Understanding how the many platform capabilities fit together and where one component's responsibility ends and another begins.
-- What do I want to understand better next time?
-- How to design a small end-to-end data product that uses governed data to deliver a useful analytics or AI experience.
+- Easy: Recognizing familiar ideas such as data pipelines, governance, analytics, and AI/BI in the wider platform.
+- Difficult: Understanding how the many platform capabilities fit together and where one component's responsibility ends and another begins.
+- Next: Designing a small end-to-end data product that uses governed data to deliver a useful analytics or AI experience.
 
 ## Mood or meme (optional)
 - Learn, build, share, accelerate—and enjoy the moment along the way.

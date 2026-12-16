@@ -46,9 +46,9 @@
 - Examples discussing normalization, dimensional modeling, and star schemas. 
 
 ## Reflection 
-- What felt easy today? Understanding why duplicate or redundant data can cause problems.
-- What felt difficult today? Keeping track of the differences between normalization levels and modeling frameworks.
-- What do I want to understand better next time? How professional data teams decide between normalized models, star schemas, and Medallion Architecture.
+- Easy: Understanding why duplicate or redundant data can cause problems.
+- Difficult: Keeping track of the differences between normalization levels and modeling frameworks.
+- Next: How professional data teams decide between normalized models, star schemas, and Medallion Architecture.
 
 ## Mood or meme 
 - So the answer isn't 'add more tables'... it's 'design better tables.' 🤯

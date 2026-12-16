@@ -39,12 +39,9 @@
 - Batch 12 weekly slides: career-path and workplace-culture sessions, financial literacy, interview workshop schedule, Databricks certification instructions, and upcoming capstone milestones.
 
 ## Reflection (optional)
-- What felt easy today?
-- Seeing career development, interviews, financial literacy, and technical certification as connected parts of professional readiness.
-- What felt difficult today?
-- Knowing how to present my experience confidently in both HR and technical interview settings.
-- What do I want to understand better next time?
-- How to prepare strong, specific examples that demonstrate my engineering skills and approach to problem-solving.
+- Easy: Seeing career development, interviews, financial literacy, and technical certification as connected parts of professional readiness.
+- Difficult: Knowing how to present my experience confidently in both HR and technical interview settings.
+- Next: Preparing strong, specific examples that demonstrate my engineering skills and approach to problem-solving.
 
 ## Mood or meme (optional)
 - Preparing for the next step: know your skills, tell your story, and keep learning.

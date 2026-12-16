@@ -39,12 +39,9 @@
 - Follow-up homework shared October 27: submit Databricks exam results by October 31, submit an initial resume by October 28, and submit the revised final resume by November 2.
 
 ## Reflection (optional)
-- What felt easy today?
-- Sharing the work we had built together and seeing the full journey come together.
-- What felt difficult today?
-- Presenting a complex project clearly while staying concise and confident.
-- What do I want to understand better next time?
-- How to keep developing my technical skills and communicate my contributions effectively in future projects and interviews.
+- Easy: Sharing the work we had built together and seeing the full journey come together.
+- Difficult: Presenting a complex project clearly while staying concise and confident.
+- Next: Continuing to develop my technical skills and communicate my contributions effectively in future projects and interviews.
 
 ## Mood or meme (optional)
 - Happy, proud, and grateful: we built it, presented it, and made it to the finish line together.

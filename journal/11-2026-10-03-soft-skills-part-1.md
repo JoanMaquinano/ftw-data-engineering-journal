@@ -51,12 +51,9 @@
 - Batch 12 weekly slides: schedule, capstone groupings, upcoming activities, and final capstone assessment rubric.
 
 ## Reflection (optional)
-- What felt easy today?
-- Understanding that documentation and presentation receive equal weight.
-- What felt difficult today?
-- Recognizing how much work is required to communicate a complete solution clearly and professionally.
-- What do I want to understand better next time?
-- How to frame technical decisions and findings for an audience with limited technical context.
+- Easy: Understanding that documentation and presentation receive equal weight.
+- Difficult: Recognizing how much work is required to communicate a complete solution clearly and professionally.
+- Next: Framing technical decisions and findings for an audience with limited technical context.
 
 ## Mood or meme (optional)
 - Moving from building the solution to explaining it, demonstrating it, and proving its impact.

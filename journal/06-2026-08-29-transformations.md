@@ -52,10 +52,10 @@
 - Instacart engineering project assignment. 
 
 ## Reflection
-- What felt easy today? Understanding why business questions drive dimensional modeling decisions.
-- What felt difficult today? Thinking like a data engineer instead of just a SQL user.
-- What do I want to understand better next time? How experienced engineers decide what belongs in Gold and how they validate those decisions.
-- One thing that clicked today: a dashboard is not the product. Trusted and well-documented data is the product.
+- Easy: Understanding why business questions drive dimensional modeling decisions.
+- Difficult: Thinking like a data engineer instead of just a SQL user.
+- Next: How experienced engineers decide what belongs in Gold and how they validate those decisions.
+- What clicked: A dashboard is not the product. Trusted and well-documented data is the product.
 
 ## Mood or meme 
 - Last week I thought data engineering was mostly SQL. This week I'm realizing the SQL is just one small piece of the system. 
