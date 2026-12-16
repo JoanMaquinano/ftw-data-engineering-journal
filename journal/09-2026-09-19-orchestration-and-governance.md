@@ -27,20 +27,20 @@
 - [x] I wrote a commit
 - [x] I pushed my changes
 
-## Decisions or assumptions (optional)
+## Decisions or assumptions
 - DB Repos are better than built-in notebook versioning when Git branches are involved.
 - Streaming tables are most compatible with Autoloader.
 
-## Evidence from today (optional)
+## Evidence from today
 - Notebook screenshots on orchestration and governance.
 - SQL snippets for COPY INTO, MERGE, UNION.
 
-## Reflection (optional)
+## Reflection
 - Easy: grasping CI/CD as a feedback loop.
 - Difficult: distinguishing orchestration concepts (retry vs rerun vs backfill).
 - Next time: practice parameterization and scheduling with cron syntax.
 
-## Mood or meme (optional)
+## Mood or meme
 - Feeling like: 🚀 "Ship it!" but cautiously, because automation can also automate errors.
 
 - Questions

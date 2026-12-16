@@ -43,17 +43,17 @@
 - [x] I wrote a commit
 - [x] I pushed my changes
 
-## Decisions or assumptions (optional)
+## Decisions or assumptions
 - Treat documentation and presentation as separate responsibilities with one shared story.
 - Build the capstone around problem relevance and insights, not only tool or platform complexity.
 
-## Evidence from today (optional)
+## Evidence from today
 - Batch 12 weekly slides: schedule, capstone groupings, upcoming activities, and final capstone assessment rubric.
 
-## Reflection (optional)
+## Reflection
 - Easy: Understanding that documentation and presentation receive equal weight.
 - Difficult: Recognizing how much work is required to communicate a complete solution clearly and professionally.
 - Next: Framing technical decisions and findings for an audience with limited technical context.
 
-## Mood or meme (optional)
+## Mood or meme
 - Moving from building the solution to explaining it, demonstrating it, and proving its impact.

@@ -33,18 +33,18 @@
 - [x] I wrote a commit
 - [x] I pushed my changes
 
-## Decisions or assumptions (optional)
+## Decisions or assumptions
 - The weekly slides identify this session as October 17.
 - Explain conclusions with evidence and consider alternative explanations before recommending action.
 
-## Evidence from today (optional)
+## Evidence from today
 - B12 Critical Thinking slides: analytical versus critical thinking, the what/why/how questions, and evidence checks.
 - Batch 12 weekly slides: capstone journey activity, mock presentations, assessment rubric, and upcoming deadlines.
 
-## Reflection (optional)
+## Reflection
 - Easy: Connecting the capstone presentation to the journey from raw data to insight.
 - Difficult: Deciding how much context and evidence to include without losing the audience in details.
 - Next: Evaluating assumptions systematically and making the capstone presentation both concise and convincing.
 
-## Mood or meme (optional)
+## Mood or meme
 - Ask what, then why, then how—and keep asking until the answer is something you can explain.

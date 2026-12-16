@@ -29,19 +29,19 @@
 - [x] I wrote a commit
 - [x] I pushed my changes
 
-## Decisions or assumptions (optional)
+## Decisions or assumptions
 - The capstone presentation was the culmination of the learning and teamwork built throughout the program.
 - Certification and resume tasks are follow-up steps after the capstone, not the main focus of this entry.
 
-## Evidence from today (optional)
+## Evidence from today
 - Our capstone project and presentation.
 - ![Our team presenting the capstone](../assets/week-14-capstone-presentation.png)
 - Follow-up homework shared October 27: submit Databricks exam results by October 31, submit an initial resume by October 28, and submit the revised final resume by November 2.
 
-## Reflection (optional)
+## Reflection
 - Easy: Sharing the work we had built together and seeing the full journey come together.
 - Difficult: Presenting a complex project clearly while staying concise and confident.
 - Next: Continuing to develop my technical skills and communicate my contributions effectively in future projects and interviews.
 
-## Mood or meme (optional)
+## Mood or meme
 - Happy, proud, and grateful: we built it, presented it, and made it to the finish line together.

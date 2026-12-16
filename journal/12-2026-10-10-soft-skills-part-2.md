@@ -31,17 +31,17 @@
 - [x] I wrote a commit
 - [x] I pushed my changes
 
-## Decisions or assumptions (optional)
+## Decisions or assumptions
 - Treat the HR and technical interview workshops as complementary preparation: one focuses on professional communication and the other on demonstrating role-specific capability.
 - Complete the certification and submit the exam result by the stated deadline to meet the clearance requirement.
 
-## Evidence from today (optional)
+## Evidence from today
 - Batch 12 weekly slides: career-path and workplace-culture sessions, financial literacy, interview workshop schedule, Databricks certification instructions, and upcoming capstone milestones.
 
-## Reflection (optional)
+## Reflection
 - Easy: Seeing career development, interviews, financial literacy, and technical certification as connected parts of professional readiness.
 - Difficult: Knowing how to present my experience confidently in both HR and technical interview settings.
 - Next: Preparing strong, specific examples that demonstrate my engineering skills and approach to problem-solving.
 
-## Mood or meme (optional)
+## Mood or meme
 - Preparing for the next step: know your skills, tell your story, and keep learning.

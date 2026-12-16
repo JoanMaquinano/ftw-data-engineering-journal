@@ -68,19 +68,19 @@
 - [x] I wrote a commit
 - [x] I pushed my changes
 
-## Decisions or assumptions (optional)
+## Decisions or assumptions
 - Start locally, then implement and validate the production pattern in Databricks.
 - Treat API ingestion with DLT as a separate pattern that must work for both SQL warehouse and Spark environments.
 - Use data minimization and anonymization before exposing any quasi-identifying or sensitive data to AI tools.
 
-## Evidence from today (optional)
+## Evidence from today
 - Open-Meteo API ingestion flow: API → download scripts or DLT → `weather_bronze`.
 - Capstone flow: floating datasets → ingestion → Gold marts → AI/BI dashboards → 15-20 minute presentation.
 
-## Reflection (optional)
+## Reflection
 - Easy: Recognizing the relationship between dashboard structure, purpose, and the audience.
 - Difficult: Combining technical pipeline decisions with visual storytelling and governance in one coherent capstone narrative.
 - Next: Choosing the smallest set of Gold marts and dashboard views that answer the most important business questions.
 
-## Mood or meme (optional)
+## Mood or meme
 - From engineered data to a live AI/BI story: build it carefully, explain it clearly, and defend it confidently.
