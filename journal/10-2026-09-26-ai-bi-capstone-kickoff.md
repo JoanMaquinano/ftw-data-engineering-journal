@@ -78,12 +78,9 @@
 - Capstone flow: floating datasets → ingestion → Gold marts → AI/BI dashboards → 15-20 minute presentation.
 
 ## Reflection (optional)
-- What felt easy today?
-- Recognizing the relationship between dashboard structure, purpose, and the audience.
-- What felt difficult today?
-- Combining technical pipeline decisions with visual storytelling and governance in one coherent capstone narrative.
-- What do I want to understand better next time?
-- How to choose the smallest set of Gold marts and dashboard views that answer the most important business questions.
+- Easy: Recognizing the relationship between dashboard structure, purpose, and the audience.
+- Difficult: Combining technical pipeline decisions with visual storytelling and governance in one coherent capstone narrative.
+- Next: Choosing the smallest set of Gold marts and dashboard views that answer the most important business questions.
 
 ## Mood or meme (optional)
 - From engineered data to a live AI/BI story: build it carefully, explain it clearly, and defend it confidently.

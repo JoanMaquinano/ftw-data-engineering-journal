@@ -39,12 +39,9 @@
 - ![Success360 materials from the JTI career seminar](../assets/jti-career-seminar-success360.png)
 
 ## Reflection (optional)
-- What felt easy today?
-- Appreciating the friendships and support that continued after FTW.
-- What felt difficult today?
-- Thinking about how to balance career ambition with wellbeing and meaningful relationships.
-- What do I want to understand better next time?
-- How to grow into a career while continuing to make room for friendship, community, and shared success.
+- Easy: Appreciating the friendships and support that continued after FTW.
+- Difficult: Balancing career ambition with wellbeing and meaningful relationships.
+- Next: Growing into a career while continuing to make room for friendship, community, and shared success.
 
 ## Mood or meme (optional)
 - Looking forward to what comes next: career growth, bouldering and coffee catch-ups, shared opportunities, and friendships that keep getting stronger.

@@ -42,12 +42,9 @@
 - Batch 12 weekly slides: capstone journey activity, mock presentations, assessment rubric, and upcoming deadlines.
 
 ## Reflection (optional)
-- What felt easy today?
-- Connecting the capstone presentation to the journey from raw data to insight.
-- What felt difficult today?
-- Deciding how much context and evidence to include without losing the audience in details.
-- What do I want to understand better next time?
-- How to evaluate assumptions systematically and make the capstone presentation both concise and convincing.
+- Easy: Connecting the capstone presentation to the journey from raw data to insight.
+- Difficult: Deciding how much context and evidence to include without losing the audience in details.
+- Next: Evaluating assumptions systematically and making the capstone presentation both concise and convincing.
 
 ## Mood or meme (optional)
 - Ask what, then why, then how—and keep asking until the answer is something you can explain.

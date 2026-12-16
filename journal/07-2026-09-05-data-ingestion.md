@@ -186,17 +186,9 @@ Useful monitoring metrics:
 
 ## Reflection 
 
-### What felt easy today?
-
-Understanding the distinction between SQL as a language and Spark as an execution engine helped clarify where Spark fits in the data engineering ecosystem.
-
-### What felt difficult today?
-
-The distributed computing concepts, especially partitions, shuffles, executors, and network transfers, were harder to visualize than traditional SQL processing.
-
-### What do I want to understand better next time?
-
-I want to understand Spark execution plans, shuffle optimization techniques, and how production teams implement automated data quality monitoring.
+- Easy: Understanding the distinction between SQL as a language and Spark as an execution engine helped clarify where Spark fits in the data engineering ecosystem.
+- Difficult: The distributed computing concepts, especially partitions, shuffles, executors, and network transfers, were harder to visualize than traditional SQL processing.
+- Next: Spark execution plans, shuffle optimization techniques, and how production teams implement automated data quality monitoring.
 
 ## Mood or meme 
 

@@ -42,9 +42,9 @@
 - Sari-sari store Medallion Architecture pipeline assignment. 
 
 ## Reflection 
-- What felt easy today? Understanding the business examples used to explain data concepts.
-- What felt difficult today? Remembering the different platform types and when each should be used.
-- What do I want to understand better next time? How raw data actually moves through Bronze, Silver, and Gold layers in Databricks.
+- Easy: Understanding the business examples used to explain data concepts.
+- Difficult: Remembering the different platform types and when each should be used.
+- Next: How raw data actually moves through Bronze, Silver, and Gold layers in Databricks.
 
 ## Mood or meme 
 - Every answer in data engineering somehow creates three new terms to learn. 😅

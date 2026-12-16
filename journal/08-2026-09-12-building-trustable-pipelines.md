@@ -50,14 +50,9 @@
 - ![A reminder that not all time in life is equal](../assets/session-8-time-priorities.png)
 
 ## Reflection
-### What felt easy today? 
-Reading different file types (CSV, JSON, Parquet) into Pandas DataFrames and writing basic incremental WHERE queries for database ingestion.
-
-### What felt difficult today? 
-Understanding how to properly handle late-arriving data and deciding which processing batch should own backdated records, as well as distinguishing CDC from SCD Type 1 vs Type 2 logic.
-
-### What do I want to understand better next time? 
-How to implement rate limiting, handling timeouts, and implementing API pagination loops safely in Python.
+- Easy: Reading different file types (CSV, JSON, Parquet) into Pandas DataFrames and writing basic incremental WHERE queries for database ingestion.
+- Difficult: Handling late-arriving data, deciding which processing batch should own backdated records, and distinguishing CDC from SCD Type 1 vs Type 2 logic.
+- Next: Implementing rate limiting, handling timeouts, and implementing API pagination loops safely in Python.
 
 ## Mood or meme 
 🛠️ "Failure is an expected state." (Designing for when things break, not just when they work!)
