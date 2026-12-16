@@ -25,13 +25,13 @@
 - [x] I wrote a commit
 - [x] I pushed my changes
 
-## Evidence from today (optional)
+## Evidence from today
 - JTI career seminar discussion outline: succeeding in a first job, professional development, effective communication, and foundations for success in life.
 - ![Success360 materials from the JTI career seminar](../assets/jti-career-seminar-success360.png)
 
-## Reflection (optional)
+## Reflection
 - I am grateful that the friendships from FTW have continued through time together, bouldering, coffee, and sharing opportunities.
 - I am looking forward to growing in my career while making room for these friendships and the sisterhood we have built.
 
-## Mood or meme (optional)
+## Mood or meme
 - Looking forward to more growth, more bouldering and coffee, more shared opportunities, and many more years of friendship.

@@ -35,18 +35,18 @@
 - [x] I wrote a commit
 - [x] I pushed my changes
 
-## Decisions or assumptions (optional)
+## Decisions or assumptions
 - Treat the platform overview as an example of how the concepts from the program can connect, rather than as a requirement to use every product in one project.
 - Start with a clear data or business need, then select the platform components that support it.
 
-## Evidence from today (optional)
+## Evidence from today
 - Databricks Builders Day platform overview.
 - ![Celebrating Databricks Builders Day](../assets/databricks-builders-day-2026.png)
 
-## Reflection (optional)
+## Reflection
 - Easy: Recognizing familiar ideas such as data pipelines, governance, analytics, and AI/BI in the wider platform.
 - Difficult: Understanding how the many platform capabilities fit together and where one component's responsibility ends and another begins.
 - Next: Designing a small end-to-end data product that uses governed data to deliver a useful analytics or AI experience.
 
-## Mood or meme (optional)
+## Mood or meme
 - Learn, build, share, accelerate—and enjoy the moment along the way.
