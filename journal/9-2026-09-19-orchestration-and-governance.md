@@ -1,4 +1,4 @@
-# Journal - 2026-09-26 - Session 9 Orchestration & Governance
+# Journal - 2026-09-19 - Session 9: Orchestration & Governance
 
 ## Today in one sentence
 - Learned orchestration, governance, and how CI/CD connects development to production.
