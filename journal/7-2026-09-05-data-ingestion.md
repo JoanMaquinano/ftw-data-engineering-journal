@@ -1,4 +1,4 @@
-# Journal - 2026-09-07 - Session 7 Data Ingestion
+# Journal - 2026-09-05 - Session 7: Communication, Spark & Data Quality
 
 ## Today in one sentence
 

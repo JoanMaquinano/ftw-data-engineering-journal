@@ -22,15 +22,23 @@ The goal of this repository is not to create perfect notes, but to build a consi
 
 ## 🗂️ Journal Entries
 
-| Session | Topic |
-|----------|----------|
-| 0 | Orientation |
-| 1 | Data Fundamentals |
-| 2 | Problem Framing |
-| 3 | Data Practices and Career Paths |
-| 4 | Databricks Foundations |
-| 5 | SQL + Data Modelling |
-| 6 | Spark & Transformations |
+| Entry | Date | Topic |
+|------:|------------|-------|
+| 0 | 2026-07-18 | Orientation |
+| 1 | 2026-07-25 | Data Fundamentals |
+| 2 | 2026-08-01 | Problem Framing |
+| 3 | 2026-08-08 | Data Practices and Career Paths |
+| 4 | 2026-08-15 | Databricks Foundations |
+| 5 | 2026-08-22 | SQL + Data Modelling |
+| 6 | 2026-08-29 | Dimensional Modeling & Engineering Practices |
+| 7 | 2026-09-05 | Communication, Spark & Data Quality |
+| 8 | 2026-09-12 | Trustable Pipelines & Ingestion Patterns |
+| 9 | 2026-09-19 | Orchestration & Governance |
+| 10 | 2026-09-26 | AI/BI Capstone Kickoff |
+| 11 | 2026-10-03 | Capstone Assessment & Presentation |
+| 12 | 2026-10-10 | Career Readiness & Interview Preparation |
+| 13 | 2026-10-17 | Critical Thinking & Capstone Presentations |
+| 14 | 2026-10-24 | Capstone Presentation & Celebration |
 
 ---
 
