@@ -21,6 +21,9 @@
 - [x] Learn more about the responsibilities of a data engineer in a real-world project.
 - [x] Continue practicing Databricks and SQL fundamentals.
 
+## Evidence from today
+- ![A reminder of the data engineering career I was working toward](../assets/session-3-data-engineering-career-paths.png)
+
 <br>
 
 ## Git checkpoint

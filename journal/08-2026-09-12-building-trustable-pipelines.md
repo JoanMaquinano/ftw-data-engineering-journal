@@ -46,6 +46,8 @@
       PARTITION BY customer_id
       ORDER BY updated_at DESC
   ) = 1;
+  ```
+- ![A reminder that not all time in life is equal](../assets/session-8-time-priorities.png)
 
 ## Reflection
 ### What felt easy today? 

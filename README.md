@@ -37,9 +37,10 @@ The goal of this repository is not to create perfect notes, but to build a consi
 | 10 | 2026-09-26 | AI/BI Capstone Kickoff |
 | 11 | 2026-10-03 | Capstone Assessment & Presentation |
 | 12 | 2026-10-10 | Career Readiness & Interview Preparation |
-| 13 | 2026-10-16 | Databricks Builders Day |
-| 14 | 2026-10-17 | Critical Thinking & Capstone Presentations |
-| 15 | 2026-10-24 | Capstone Presentation & Celebration |
+| 12.5 | 2026-10-16 | Databricks Builders Day |
+| 13 | 2026-10-17 | Critical Thinking & Capstone Presentations |
+| 14 | 2026-10-24 | Capstone Presentation & Celebration |
+| 15 | After FTW | Career Seminar, Friendship & Sisterhood |
 
 ---
 
