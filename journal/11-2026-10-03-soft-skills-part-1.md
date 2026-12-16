@@ -36,12 +36,12 @@
 - How to balance technical depth with clarity for an audience that may include nontechnical judges.
 
 ## One small next step
-- [ ] Review the capstone rubric and identify the evidence I need for each of the seven shared standards.
+- [x] Review the capstone rubric and identify the evidence I need for each of the seven shared standards.
 
 ## Git checkpoint
-- [ ] I created or updated a file
-- [ ] I wrote a commit
-- [ ] I pushed my changes
+- [x] I created or updated a file
+- [x] I wrote a commit
+- [x] I pushed my changes
 
 ## Decisions or assumptions (optional)
 - Treat documentation and presentation as separate responsibilities with one shared story.

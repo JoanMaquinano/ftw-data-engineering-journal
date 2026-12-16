@@ -26,12 +26,12 @@
 - How to distinguish a strong conclusion from one that only seems convincing because of an assumption or missing perspective.
 
 ## One small next step
-- [ ] Rehearse the capstone story from problem to data engineering, solution, insight, and impact, and prepare evidence for the key conclusions.
+- [x] Rehearse the capstone story from problem to data engineering, solution, insight, and impact, and prepare evidence for the key conclusions.
 
 ## Git checkpoint
-- [ ] I created or updated a file
-- [ ] I wrote a commit
-- [ ] I pushed my changes
+- [x] I created or updated a file
+- [x] I wrote a commit
+- [x] I pushed my changes
 
 ## Decisions or assumptions (optional)
 - The weekly slides identify this session as October 17.

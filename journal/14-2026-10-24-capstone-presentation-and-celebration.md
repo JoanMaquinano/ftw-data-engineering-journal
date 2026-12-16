@@ -22,12 +22,12 @@
 - How to keep improving after the capstone while balancing certification preparation and career materials.
 
 ## One small next step
-- [ ] Celebrate the capstone milestone, then continue certification review and revise my resume using the workshop takeaways and feedback.
+- [x] Celebrate the capstone milestone, then continue certification review and revise my resume using the workshop takeaways and feedback.
 
 ## Git checkpoint
-- [ ] I created or updated a file
-- [ ] I wrote a commit
-- [ ] I pushed my changes
+- [x] I created or updated a file
+- [x] I wrote a commit
+- [x] I pushed my changes
 
 ## Decisions or assumptions (optional)
 - The capstone presentation was the culmination of the learning and teamwork built throughout the program.
@@ -35,6 +35,7 @@
 
 ## Evidence from today (optional)
 - Our capstone project and presentation.
+- ![Our team presenting the capstone](../assets/week-14-capstone-presentation.png)
 - Follow-up homework shared October 27: submit Databricks exam results by October 31, submit an initial resume by October 28, and submit the revised final resume by November 2.
 
 ## Reflection (optional)

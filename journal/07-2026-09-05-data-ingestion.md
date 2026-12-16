@@ -158,11 +158,11 @@ Useful monitoring metrics:
 
 ## One small next step
 
-- [ ] Study Spark architecture in more detail (Driver, Executors, DAG, Cluster Manager).
-- [ ] Review examples of shuffle-heavy versus shuffle-light queries.
-- [ ] Create sample data quality checks using SQL.
-- [ ] Build a mock `dq_check_results` monitoring table.
-- [ ] Learn more about Slowly Changing Dimensions (SCDs).
+- [x] Study Spark architecture in more detail (Driver, Executors, DAG, Cluster Manager).
+- [x] Review examples of shuffle-heavy versus shuffle-light queries.
+- [x] Create sample data quality checks using SQL.
+- [x] Build a mock `dq_check_results` monitoring table.
+- [x] Learn more about Slowly Changing Dimensions (SCDs).
 
 ## Git checkpoint
 
