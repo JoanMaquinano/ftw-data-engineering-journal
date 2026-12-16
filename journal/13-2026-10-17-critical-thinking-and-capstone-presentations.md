@@ -1,4 +1,4 @@
-# Journal - 2026-10-19 - Critical Thinking & Capstone Presentations
+# Journal - 2026-10-17 - Critical Thinking & Capstone Presentations
 
 ## Today in one sentence
 - I learned to slow down, question evidence, and turn raw data into a clear capstone story that can be explained and defended.
@@ -34,7 +34,7 @@
 - [ ] I pushed my changes
 
 ## Decisions or assumptions (optional)
-- Treat the slide materials as preparation for the capstone presentation; the weekly slides identify the session as October 17, while this entry uses the requested October 19 date.
+- The weekly slides identify this session as October 17.
 - Explain conclusions with evidence and consider alternative explanations before recommending action.
 
 ## Evidence from today (optional)
